@@ -1,15 +1,15 @@
 # Enrichment report
 
-Generated 2026-12-08T19:51:09.722Z
+Generated 2026-12-08T20:02:42.751Z
 
 ## Summary
 
-- Events: 251; with featured image: 251; avg gallery: 4.9
-- Date checks: 121 match, 44 mismatch, 86 no Wikidata date
-- People: 300; with portrait: 297; not human on Wikidata: 0
+- Events: 252; with featured image: 252; avg gallery: 4.9
+- Date checks: 122 match, 44 mismatch, 86 no Wikidata date
+- People: 301; with portrait: 298; not human on Wikidata: 0
 - Places: 217; with coordinates: 216; with image: 217
-- Images verified: 1981; unreachable dropped: 0
-- Extra sources: 1246
+- Images verified: 1986; unreachable dropped: 0
+- Extra sources: 1247
 
 ## Date mismatches (for editorial review)
 

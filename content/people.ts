@@ -62,6 +62,7 @@ export const peopleRegistry: Record<string, PersonRef> = {
   cleopatra: { wiki: "Cleopatra", name: "Cleopatra VII", affiliation: "Ptolemaic Egypt" },
   "constantine-the-great": { wiki: "Constantine the Great", affiliation: "Roman Empire" },
   "constantine-xi-palaiologos": { wiki: "Constantine XI Palaiologos", affiliation: "Byzantine Empire" },
+  "cornelis-de-houtman": "Cornelis de Houtman",
   "cornelis-lely": "Cornelis Lely",
   cuauhtemoc: { wiki: "Cuauhtémoc", affiliation: "Aztec Empire" },
   "cyrus-the-great": { wiki: "Cyrus the Great", affiliation: "Achaemenid Empire" },

@@ -3,6 +3,52 @@ import type { EventSeed } from "../types";
 /** The Dutch East India Company (VOC): trade, conquest, exploration and its end. */
 export const vocEvents: EventSeed[] = [
   {
+    slug: "first-dutch-expedition-to-indonesia",
+    title: "First Dutch expedition to the East Indies",
+    alt: ["First Dutch Expedition to Indonesia", "Cornelis de Houtman's voyage", "Compagnie van Verre"],
+    date: "1595-04-02",
+    end: "1597-08",
+    period: "early-modern",
+    category: "exploration",
+    region: "southeast-asia",
+    location: "From Texel to Banten, Java",
+    places: ["amsterdam"],
+    civ: ["dutch-republic"],
+    wiki: "First Dutch Expedition to the East Indies",
+    // The lead image is a map of the Banten Sultanate; the article's engraving of the fleet is more specific.
+    image: "File:Fleet of Cornelis de Houtman.jpg",
+    keywords: ["Cornelis de Houtman", "Banten", "spice trade", "Compagnie van Verre", "Linschoten", "voorcompagnieën"],
+    summary:
+      "Four ships under Cornelis de Houtman sailed from the Netherlands to Banten on Java and back, proving that Dutch merchants could trade directly in Asia and setting off the rush that led to the VOC.",
+    overview:
+      "The voyage was financed by Amsterdam merchants of the Compagnie van Verre. It was poorly led and costly in lives: of about 249 men who set out, roughly 87 returned in 1597. But it brought back pepper and showed the route could be sailed, and within a few years several rival Dutch companies were sending fleets to Asia.",
+    context:
+      "From 1580 Portugal was ruled by the Spanish king, the Dutch Republic's enemy in the Eighty Years' War, and Dutch merchants lost easy access to spices sold in Lisbon. Information about the Portuguese route to Asia was closely guarded; Houtman gathered intelligence in Lisbon, and Jan Huyghen van Linschoten, who had served the Portuguese in Goa, published sailing directions in 1595–1596.",
+    narrative:
+      "The fleet left Texel on 2 April 1595 and reached Banten, the main pepper port of western Java, in June 1596. Houtman's quarrels with local rulers and Portuguese traders, and violent incidents along the coast of Java and Bali, made trade difficult. Scurvy and fighting killed many crew members, and one ship had to be abandoned.\n\nThe return in August 1597 was a modest commercial success but a decisive one. Merchants in Amsterdam, Zeeland and other towns founded competing companies, the so-called voorcompagnieën, and a second Amsterdam fleet under Jacob van Neck made large profits in 1599. To end the costly rivalry and strengthen the Republic against Spain and Portugal, the States General merged the companies into the VOC in 1602.",
+    causes: [
+      "Loss of access to the Lisbon spice market during the war with Spain",
+      "Leaked knowledge of Portuguese sailing routes",
+      "Amsterdam merchants' capital and ambition",
+    ],
+    consequences: [
+      "Proof that Dutch ships could trade directly with Asia",
+      "A wave of rival Dutch trading companies (voorcompagnieën)",
+      "Their merger into the VOC in 1602",
+    ],
+    timeline: [
+      ["1595-04-02", "Fleet leaves Texel", "Four ships under Cornelis de Houtman."],
+      ["1596-06", "Arrival at Banten", "The main pepper port of western Java."],
+      ["1597-08", "Return to the Netherlands", "Three ships and about 87 survivors."],
+      ["1599", "Second expedition returns", "Jacob van Neck's fleet makes large profits."],
+    ],
+    people: [["cornelis-de-houtman", "Commander of the expedition"]],
+    relations: [
+      ["contributed_to", "dutch-east-india-company", "The voyage's success set off rival Dutch companies, which the States General merged into the VOC in 1602."],
+      ["related_to", "vasco-da-gama-reaches-india", "The Dutch followed the route around Africa that the Portuguese had pioneered a century earlier."],
+    ],
+  },
+  {
     slug: "amsterdam-stock-exchange",
     title: "VOC shares begin trading in Amsterdam",
     alt: ["Amsterdam Stock Exchange", "Amsterdam Bourse", "Beurs van Hendrick de Keyser"],

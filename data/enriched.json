@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T19:51:09.722Z",
+ "generatedAt": "2026-12-08T20:02:42.751Z",
  "events": {
   "invention-of-cuneiform": {
    "qid": "Q401",
@@ -17432,6 +17432,42 @@
     "detail": "Matches Wikidata (start 1962-10-11 (day, gregorian), end 1965-12-08 (day, gregorian))."
    }
   },
+  "first-dutch-expedition-to-indonesia": {
+   "qid": "Q2787168",
+   "wikiTitle": "First Dutch Expedition to the East Indies",
+   "wikiUrl": "https://en.wikipedia.org/wiki/First_Dutch_Expedition_to_the_East_Indies",
+   "featured": {
+    "file": "File:Fleet of Cornelis de Houtman.jpg",
+    "method": "curated"
+   },
+   "gallery": [
+    {
+     "file": "File:Descriptio Hydrographica accomodata ad Batavorum navigatione in Javam insulam Indiae orientalis saetam ad quam postridie calendas Arpilis ann'1595 ex Hollandia solverunt et ex qua domum redierunt Idus Augusti anno... - btv1b8492847b.jpg",
+     "caption": "A 1599 map of the route of the fleet within the bounds of the Portuguese sphere under the treaties of Tordesillas and Zaragoza, displaying the Dutch geographical knowledge at the time."
+    },
+    {
+     "file": "File:Scharmützel der Stadt Bantam mit den Holländern 1596.jpg",
+     "caption": "Shooting on the city of Bantam and attack of the prahus."
+    },
+    {
+     "file": "File:COLLECTIE TROPENMUSEUM Wandschildering 'La réception de Cornelis de Houtman a Java en 1595' door Paulides in het Nederlandse paviljoen op de Koloniale Wereldtentoonstelling in Parijs TMnr 60011222.jpg",
+     "caption": "Wall painting La réception de Cornelis de Houtman a Java en 1595 by Paulides in the Dutch pavilion at the Colonial World Exhibition in Paris. Photo KIT."
+    }
+   ],
+   "extraSources": [
+    {
+     "url": "https://lccn.loc.gov/63007939",
+     "title": "Library of Congress Catalog",
+     "publisher": "Library of Congress",
+     "type": "library",
+     "status": 200
+    }
+   ],
+   "dateCheck": {
+    "status": "match",
+    "detail": "Matches Wikidata (start 1595-04-02 (day, gregorian), end 1597-08-14 (day, gregorian))."
+   }
+  },
   "amsterdam-stock-exchange": {
    "qid": "Q478720",
    "wikiTitle": "Euronext Amsterdam",
@@ -19392,6 +19428,33 @@
    "citizenship": "Byzantine Empire",
    "portrait": {
     "file": "File:Konstantinos XI Palaiologos fresco (less edited).jpg",
+    "method": "wikidata_p18"
+   }
+  },
+  "cornelis-de-houtman": {
+   "qid": "Q558994",
+   "wikiTitle": "Cornelis de Houtman",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Cornelis_de_Houtman",
+   "isHuman": true,
+   "shortDescription": "Dutch explorer (1565–1599)",
+   "biography": "Cornelis de Houtman (2 April 1565 – 11 September 1599) was a Dutch merchant seaman who commanded the first Dutch expedition to the East Indies. Although the voyage was difficult and yielded only a modest profit, Houtman showed that the Portuguese monopoly on the spice trade was vulnerable. A flurry of Dutch trading voyages followed, eventually leading to the displacement of the Portuguese and the establishment of a Dutch monopoly on spice trading in the East Indies.",
+   "birth": {
+    "year": 1565,
+    "month": 4,
+    "day": 2,
+    "precision": "day",
+    "calendar": "julian"
+   },
+   "death": {
+    "year": 1599,
+    "month": 9,
+    "day": 1,
+    "precision": "day",
+    "calendar": "gregorian"
+   },
+   "citizenship": "Seventeen Provinces",
+   "portrait": {
+    "file": "File:Cornelis de Houtman.jpg",
     "method": "wikidata_p18"
    }
   },
@@ -21543,7 +21606,7 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/Joan_of_Arc",
    "isHuman": true,
    "shortDescription": "French folk heroine and saint (1412–1431)",
-   "biography": "Joan of Arc (French: Jeanne d'Arc [ʒan daʁk] ; Middle French: Jehanne Darc [ʒəˈãnə ˈdark]; c. 1412 – 30 May 1431) is a patron saint of France, honored as a defender of the French nation for her role in the siege of Orléans and securing the coronation of Charles VII of France during the Hundred Years' War. Claiming to be acting under divine guidance, she became a military leader who gained recognition as a savior of France. Joan was born to a propertied peasant family at Domrémy in northeast France.",
+   "biography": "Joan of Arc (French: Jeanne d'Arc [ʒan daʁk] ; Middle French: Jehanne Darc [ʒəˈãnə ˈdark]; c. 1412 – 30 May 1431) is a patron saint of France, honored as a defender of the French nation for her role in the siege of Orléans and securing the coronation of Charles VII of France during the Hundred Years' War. Claiming to be acting under divine guidance, she became a military leader who gained recognition as a savior of France and was later canonized in the Catholic Church. Joan was born to a propertied peasant family at Domrémy in northeast France.",
    "birth": {
     "year": 1412,
     "month": null,
@@ -21753,7 +21816,7 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/John_Maynard_Keynes",
    "isHuman": true,
    "shortDescription": "British economist (1883–1946)",
-   "biography": "John Maynard Keynes, 1st Baron Keynes ( KAYNZ; 5 June 1883 – 21 April 1946), was an English economist. His writings formed the basis for the school of thought known as Keynesian economics, as well as its various offshoots. Originally trained in mathematics, he built on and refined earlier work on the causes of business cycles. His ideas, further developed after his death as New Keynesianism, are seen as foundational to mainstream macroeconomics.",
+   "biography": "John Maynard Keynes, 1st Baron Keynes ( KAYNZ; 5 June 1883 – 21 April 1946), generally known as Maynard Keynes, was an English economist. His writings formed the basis for the school of thought known as Keynesian economics, as well as its various offshoots. Originally trained in mathematics, he built on and refined earlier work on the causes of business cycles. His ideas, further developed after his death as New Keynesianism, are seen as foundational to mainstream macroeconomics.",
    "birth": {
     "year": 1883,
     "month": 6,
@@ -21888,7 +21951,7 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/Josephus",
    "isHuman": true,
    "shortDescription": "Roman–Jewish historian and military leader (c. 37 – c. 100)",
-   "biography": "Flavius Josephus (born Yosef ben Mattityahu; c. AD 36 – c. 100) was a Roman–Jewish historian and military leader. Best known for writing The Jewish War, he was born in Jerusalem—then part of the Roman province of Judea—to a father of priestly descent and a mother who claimed Hasmonean royal ancestry.",
+   "biography": "Flavius Josephus (born Yosef ben Mattityahu; c. AD 36 – c. 100) was a Roman–Jewish historian and military leader, best known for writing The Jewish War (c. AD 75) and Antiquities of the Jews (c.",
    "birth": {
     "year": 37,
     "month": null,
@@ -21969,7 +22032,7 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/Justinian_I",
    "isHuman": true,
    "shortDescription": "Roman emperor from 527 to 565",
-   "biography": "Justinian I (Latin: Iustinianus, Byzantine Greek: Ἰουστινιανός, romanized: Ioustinianós; 482 – 14 November 565), also known as Justinian the Great, was Roman emperor from 527 to 565. His reign was marked by the ambitious but only partly realized renovatio imperii ('restoration of the Empire'). This ambition was expressed by the partial recovery of the territories of the defunct Western Roman Empire. His general, Belisarius, swiftly conquered the Vandal Kingdom in North Africa.",
+   "biography": "Justinian I (Latin: Iustinianus, Medieval Greek: Ἰουστινιανός, romanized: Ioustinianós; 482 – 14 November 565), also known as Justinian the Great, was Roman emperor from 527 to 565. His reign was marked by the ambitious but only partly realized renovatio imperii ('restoration of the Empire'). This ambition was expressed by the partial recovery of the territories of the defunct Western Roman Empire. His general, Belisarius, swiftly conquered the Vandal Kingdom in North Africa.",
    "birth": {
     "year": 482,
     "month": 5,
@@ -60687,6 +60750,94 @@
    "credit": "Own work",
    "httpStatus": 200
   },
+  "File:Fleet of Cornelis de Houtman.jpg": {
+   "file": "File:Fleet of Cornelis de Houtman.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Fleet_of_Cornelis_de_Houtman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Fleet_of_Cornelis_de_Houtman.jpg/1280px-Fleet_of_Cornelis_de_Houtman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbWidth": 1280,
+   "thumbHeight": 588,
+   "smallUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Fleet_of_Cornelis_de_Houtman.jpg/500px-Fleet_of_Cornelis_de_Houtman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "derived": false,
+   "width": 2817,
+   "height": 1295,
+   "mime": "image/jpeg",
+   "objectName": "Fleet of Cornelis de Houtman",
+   "description": "Fleet_of_Cornelis_de_Houtman",
+   "creator": "17th century artist",
+   "dateText": "17th century",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleet_of_Cornelis_de_Houtman.jpg",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "credit": "\"Bali Chronicle\" Willard Hanna",
+   "httpStatus": 200
+  },
+  "File:Descriptio Hydrographica accomodata ad Batavorum navigatione in Javam insulam Indiae orientalis saetam ad quam postridie calendas Arpilis ann'1595 ex Hollandia solverunt et ex qua domum redierunt Idus Augusti anno... - btv1b8492847b.jpg": {
+   "file": "File:Descriptio Hydrographica accomodata ad Batavorum navigatione in Javam insulam Indiae orientalis saetam ad quam postridie calendas Arpilis ann'1595 ex Hollandia solverunt et ex qua domum redierunt Idus Augusti anno... - btv1b8492847b.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Descriptio_Hydrographica_accomodata_ad_Batavorum_navigatione_in_Javam_insulam_Indiae_orientalis_saetam_ad_quam_postridie_calendas_Arpilis_ann%271595_ex_Hollandia_solverunt_et_ex_qua_domum_redierunt_Idus_Augusti_anno..._-_btv1b8492847b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Descriptio_Hydrographica_accomodata_ad_Batavorum_navigatione_in_Javam_insulam_Indiae_orientalis_saetam_ad_quam_postridie_calendas_Arpilis_ann%271595_ex_Hollandia_solverunt_et_ex_qua_domum_redierunt_Idus_Augusti_anno..._-_btv1b8492847b.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbWidth": 1280,
+   "thumbHeight": 736,
+   "smallUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Descriptio_Hydrographica_accomodata_ad_Batavorum_navigatione_in_Javam_insulam_Indiae_orientalis_saetam_ad_quam_postridie_calendas_Arpilis_ann%271595_ex_Hollandia_solverunt_et_ex_qua_domum_redierunt_Idus_Augusti_anno..._-_btv1b8492847b.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "derived": false,
+   "width": 10896,
+   "height": 6268,
+   "mime": "image/jpeg",
+   "objectName": "Descriptio Hydrographica accomodata ad Batavorum navigatione in Javam insulam Indiae orientalis saetam ad quam postridie calendas Arpilis ann'1595 ex Hollandia solverunt et ex qua domum redierunt Idus Augusti anno 1597. Horum extus reditusq. via his notis demonstratur Alternative title: Eygentliche und ausfuhrliche Mappa de Orientallischen Indien darinen auch mit puntten angezeichnet di hin und wider um Reise der Hollander nach der Inseln Java...",
+   "description": "A Dutch map of the First Dutch Expedition to the East Indies, c. 1595.",
+   "creator": null,
+   "dateText": "1599",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Descriptio_Hydrographica_accomodata_ad_Batavorum_navigatione_in_Javam_insulam_Indiae_orientalis_saetam_ad_quam_postridie_calendas_Arpilis_ann%271595_ex_Hollandia_solverunt_et_ex_qua_domum_redierunt_Idus_Augusti_anno..._-_btv1b8492847b.jpg",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "credit": "Bibliothèque nationale de France",
+   "httpStatus": 200
+  },
+  "File:Scharmützel der Stadt Bantam mit den Holländern 1596.jpg": {
+   "file": "File:Scharmützel der Stadt Bantam mit den Holländern 1596.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Scharm%C3%BCtzel_der_Stadt_Bantam_mit_den_Holl%C3%A4ndern_1596.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Scharm%C3%BCtzel_der_Stadt_Bantam_mit_den_Holl%C3%A4ndern_1596.jpg/960px-Scharm%C3%BCtzel_der_Stadt_Bantam_mit_den_Holl%C3%A4ndern_1596.jpg",
+   "thumbWidth": 960,
+   "thumbHeight": 917,
+   "smallUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Scharm%C3%BCtzel_der_Stadt_Bantam_mit_den_Holl%C3%A4ndern_1596.jpg/500px-Scharm%C3%BCtzel_der_Stadt_Bantam_mit_den_Holl%C3%A4ndern_1596.jpg",
+   "derived": true,
+   "width": 1189,
+   "height": 1136,
+   "mime": "image/jpeg",
+   "objectName": "Scharmützel der Stadt Bantam mit den Holländern 1596",
+   "description": "Bombardment of Bantam (Java) by the Dutch fleet, September of 1596, to force the release of arrested captain Cornelis de Houtman",
+   "creator": "Levinus Hulsius",
+   "dateText": "1598-02-01",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scharm%C3%BCtzel_der_Stadt_Bantam_mit_den_Holl%C3%A4ndern_1596.jpg",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "credit": "\"Kurze Wahrhaftige Beschreibung der neuen Reise...\" (herausgegeben von Levinus Hulsius 1598 in Nürnberg), Sächsische Landesbibliothek Dresden",
+   "httpStatus": 200
+  },
+  "File:COLLECTIE TROPENMUSEUM Wandschildering 'La réception de Cornelis de Houtman a Java en 1595' door Paulides in het Nederlandse paviljoen op de Koloniale Wereldtentoonstelling in Parijs TMnr 60011222.jpg": {
+   "file": "File:COLLECTIE TROPENMUSEUM Wandschildering 'La réception de Cornelis de Houtman a Java en 1595' door Paulides in het Nederlandse paviljoen op de Koloniale Wereldtentoonstelling in Parijs TMnr 60011222.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/COLLECTIE_TROPENMUSEUM_Wandschildering_%27La_r%C3%A9ception_de_Cornelis_de_Houtman_a_Java_en_1595%27_door_Paulides_in_het_Nederlandse_paviljoen_op_de_Koloniale_Wereldtentoonstelling_in_Parijs_TMnr_60011222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/COLLECTIE_TROPENMUSEUM_Wandschildering_%27La_r%C3%A9ception_de_Cornelis_de_Houtman_a_Java_en_1595%27_door_Paulides_in_het_Nederlandse_paviljoen_op_de_Koloniale_Wereldtentoonstelling_in_Parijs_TMnr_60011222.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbWidth": 1280,
+   "thumbHeight": 552,
+   "smallUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/COLLECTIE_TROPENMUSEUM_Wandschildering_%27La_r%C3%A9ception_de_Cornelis_de_Houtman_a_Java_en_1595%27_door_Paulides_in_het_Nederlandse_paviljoen_op_de_Koloniale_Wereldtentoonstelling_in_Parijs_TMnr_60011222.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "derived": false,
+   "width": 2099,
+   "height": 906,
+   "mime": "image/jpeg",
+   "objectName": "COLLECTIE TROPENMUSEUM Wandschildering 'La réception de Cornelis de Houtman a Java en 1595' door Paulides in het Nederlandse paviljoen op de Koloniale Wereldtentoonstelling in Parijs TMnr 60011222",
+   "description": "foto. Wandschildering 'La réception de Cornelis de Houtman à Java en 1595' door Paulides in het Nederlandse paviljoen op de Koloniale Wereldtentoonstelling in Parijs",
+   "creator": "Hendrik Paulides 1892-1967 (Schilder). niet bekend / unknown (Fotograaf/photographer).",
+   "dateText": "1931",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Wandschildering_%27La_r%C3%A9ception_de_Cornelis_de_Houtman_a_Java_en_1595%27_door_Paulides_in_het_Nederlandse_paviljoen_op_de_Koloniale_Wereldtentoonstelling_in_Parijs_TMnr_60011222.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attributionRequired": true,
+   "credit": "Wereldmuseum Amsterdam",
+   "httpStatus": 200
+  },
   "File:20220525.Amsterdam.-028.jpg": {
    "file": "File:20220525.Amsterdam.-028.jpg",
    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/20220525.Amsterdam.-028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -62868,6 +63019,28 @@
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "attributionRequired": false,
    "credit": "Own work",
+   "httpStatus": 200
+  },
+  "File:Cornelis de Houtman.jpg": {
+   "file": "File:Cornelis de Houtman.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cornelis_de_Houtman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cornelis_de_Houtman.jpg/250px-Cornelis_de_Houtman.jpg",
+   "thumbWidth": 250,
+   "thumbHeight": 373,
+   "smallUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cornelis_de_Houtman.jpg/250px-Cornelis_de_Houtman.jpg",
+   "derived": true,
+   "width": 285,
+   "height": 425,
+   "mime": "image/jpeg",
+   "objectName": "Cornelis de Houtman",
+   "description": null,
+   "creator": null,
+   "dateText": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornelis_de_Houtman.jpg",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "credit": null,
    "httpStatus": 200
   },
   "File:Dr. C. Lely.jpg": {

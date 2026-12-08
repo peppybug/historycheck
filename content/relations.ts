@@ -34,4 +34,7 @@ export const extraRelations: [string, RelationKind, string, string][] = [
   ["dutch-east-india-company", "led_to", "amsterdam-stock-exchange", "The VOC's transferable shares created the market traded on the Amsterdam exchange."],
   ["dutch-east-india-company", "contributed_to", "conquest-of-the-banda-islands", "The company's drive for a nutmeg monopoly led to the conquest."],
   ["batavian-revolution", "contributed_to", "voc-dissolved", "The Batavian Republic nationalised the bankrupt company in 1796 and let its charter lapse."],
+  ["eighty-years-war", "contributed_to", "dutch-east-india-company", "War with Spain, which ruled Portugal from 1580, cut Dutch merchants off from the Lisbon spice market and pushed them to trade directly in Asia."],
+  ["fall-of-antwerp", "contributed_to", "dutch-east-india-company", "Merchants and capital that left Antwerp after 1585 helped make Amsterdam the base of the VOC."],
+  ["eighty-years-war", "contributed_to", "first-dutch-expedition-to-indonesia", "The loss of access to Lisbon's spice market drove Dutch merchants to send their own ships to Asia."],
 ];
