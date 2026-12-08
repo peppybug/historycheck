@@ -30,4 +30,8 @@ export const extraRelations: [string, RelationKind, string, string][] = [
   ["ninety-five-theses", "contributed_to", "council-of-trent", "The Protestant challenge made a council to define Catholic doctrine and reform the Church unavoidable."],
   ["ninety-five-theses", "contributed_to", "beeldenstorm", "Reformation ideas, in their Calvinist form, inspired the attack on religious images."],
   ["edict-of-milan", "followed_by", "council-of-nicaea", "Twelve years after legalising Christianity, Constantine convened the first ecumenical council."],
+  ["dutch-east-india-company", "contributed_to", "battle-of-jayakarta", "The company needed a permanent base in Asia; Coen seized Jayakarta to build one."],
+  ["dutch-east-india-company", "led_to", "amsterdam-stock-exchange", "The VOC's transferable shares created the market traded on the Amsterdam exchange."],
+  ["dutch-east-india-company", "contributed_to", "conquest-of-the-banda-islands", "The company's drive for a nutmeg monopoly led to the conquest."],
+  ["batavian-revolution", "contributed_to", "voc-dissolved", "The Batavian Republic nationalised the bankrupt company in 1796 and let its charter lapse."],
 ];

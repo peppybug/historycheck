@@ -11,6 +11,7 @@ import { netherlandsEvents } from "./netherlands";
 import { netherlandsModernEvents } from "./netherlands-modern";
 import { artEvents } from "./art";
 import { inventionEvents, faithEvents } from "./faith-and-invention";
+import { vocEvents } from "./voc";
 
 export const allEvents: EventSeed[] = [
   ...ancientEvents,
@@ -26,4 +27,5 @@ export const allEvents: EventSeed[] = [
   ...artEvents,
   ...inventionEvents,
   ...faithEvents,
+  ...vocEvents,
 ];
