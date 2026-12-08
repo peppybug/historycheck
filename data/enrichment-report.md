@@ -1,15 +1,15 @@
 # Enrichment report
 
-Generated 2026-11-23T18:27:08.403Z
+Generated 2026-12-08T19:51:09.722Z
 
 ## Summary
 
-- Events: 239; with featured image: 239; avg gallery: 5.0
-- Date checks: 117 match, 42 mismatch, 80 no Wikidata date
-- People: 290; with portrait: 289; not human on Wikidata: 0
-- Places: 210; with coordinates: 209; with image: 210
-- Images verified: 1919; unreachable dropped: 0
-- Extra sources: 1224
+- Events: 251; with featured image: 251; avg gallery: 4.9
+- Date checks: 121 match, 44 mismatch, 86 no Wikidata date
+- People: 300; with portrait: 297; not human on Wikidata: 0
+- Places: 217; with coordinates: 216; with image: 217
+- Images verified: 1981; unreachable dropped: 0
+- Extra sources: 1246
 
 ## Date mismatches (for editorial review)
 
@@ -55,6 +55,8 @@ Generated 2026-11-23T18:27:08.403Z
 - **marconi-transatlantic-radio** (1901-12-12): year 1901 vs Wikidata 1891 (year, gregorian)
 - **siege-of-jerusalem-70** (70-04 → 70-09): month 4 vs Wikidata 70-02 (month, gregorian)
 - **council-of-trent** (1545-12-13 → 1563-12-04): date 12/4 vs Wikidata 1563-02-21 (day, julian)
+- **conquest-of-the-banda-islands** (1621-02 → 1621-05): year 1621 vs Wikidata 1609 (year, gregorian)
+- **siege-of-fort-zeelandia** (1661-04-30 → 1662-02-01): date 4/30 vs Wikidata 1661-03-30 (day, gregorian)
 
 ## Events without a featured image
 

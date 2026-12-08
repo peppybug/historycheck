@@ -97,4 +97,9 @@ export const reviewedDates: Record<string, string> = {
     "Titus's campaign against the city began early in 70 CE; Josephus places the start of the siege itself shortly before Passover, in the spring. Month-level dates are approximate.",
   "council-of-trent":
     "The council's final session closed on 4 December 1563 (Gregorian; the calendar reform came only in 1582). Wikidata's end date of 21 February 1563 does not match the council's own record.",
+  // VOC
+  "conquest-of-the-banda-islands":
+    "Wikidata dates the wider conflict over the Banda Islands from 1609, when VOC admiral Verhoeven was killed there; this record covers Coen's conquest of 1621.",
+  "siege-of-fort-zeelandia":
+    "Koxinga's fleet left Kinmen in March 1661 and landed near Fort Zeelandia on 30 April 1661 (Gregorian), the date given in Dutch records and on Wikipedia; Wikidata's 30 March appears to reflect the departure.",
 };

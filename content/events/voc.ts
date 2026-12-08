@@ -122,7 +122,7 @@ export const vocEvents: EventSeed[] = [
   {
     slug: "battle-of-jayakarta",
     title: "Founding of Batavia",
-    alt: ["Battle of Jayakarta (1619)", "Conquest of Jayakarta", "Batavia founded"],
+    alt: ["Fall of Jayakarta", "Jayakarta War", "Batavia founded"],
     date: "1619-05-30",
     period: "early-modern",
     category: "conflict",
@@ -130,7 +130,7 @@ export const vocEvents: EventSeed[] = [
     location: "Jayakarta (Jakarta), Java",
     places: ["batavia"],
     civ: ["dutch-republic"],
-    wiki: "Battle of Jayakarta (1619)",
+    wiki: "Fall of Jayakarta",
     keywords: ["VOC", "Jan Pieterszoon Coen", "Batavia", "Jakarta", "Java", "colonialism"],
     summary:
       "VOC forces under Jan Pieterszoon Coen captured and destroyed the Javanese port of Jayakarta and built Batavia on its ruins, which became the company's headquarters in Asia.",
@@ -259,6 +259,8 @@ export const vocEvents: EventSeed[] = [
     places: ["houtman-abrolhos"],
     civ: ["dutch-republic"],
     wiki: "Batavia (1628 ship)",
+    // Chosen from the article's own media (the lead image is a modern replica).
+    image: "File:Ongeluckige voyagie 01.jpg",
     keywords: ["VOC", "shipwreck", "mutiny", "Jeronimus Cornelisz", "Francisco Pelsaert", "Western Australia"],
     summary:
       "The VOC's new flagship Batavia struck a reef off Western Australia on its maiden voyage. While the commander sailed for help, a mutineer took control of the survivors and murdered more than a hundred of them.",
@@ -293,7 +295,7 @@ export const vocEvents: EventSeed[] = [
   {
     slug: "capture-of-malacca-1641",
     title: "The VOC captures Malacca from the Portuguese",
-    alt: ["Capture of Malacca (1641)", "Siege of Malacca"],
+    alt: ["Siege of Malacca (1640–1641)", "Dutch Malacca"],
     date: "1640-08",
     end: "1641-01-14",
     period: "early-modern",
@@ -302,7 +304,7 @@ export const vocEvents: EventSeed[] = [
     location: "Malacca, Malay Peninsula",
     places: ["malacca"],
     civ: ["dutch-republic"],
-    wiki: "Capture of Malacca (1641)",
+    wiki: "Siege of Malacca (1640–1641)",
     keywords: ["VOC", "Portuguese Empire", "Johor", "Strait of Malacca", "siege"],
     summary:
       "After a siege of several months, the VOC and its ally the Sultanate of Johor captured Malacca, ending more than 130 years of Portuguese control of the strategic strait.",
@@ -473,6 +475,8 @@ export const vocEvents: EventSeed[] = [
     location: "Dutch East Indies and the Batavian Republic",
     places: ["batavia", "amsterdam"],
     wiki: "Dutch East Indies",
+    // Chosen from the article's own media (the lead image is a national flag).
+    image: "File:Dutch East Indies Expansion.gif",
     keywords: ["VOC", "bankruptcy", "Batavian Republic", "colonialism", "Dutch East Indies"],
     dateNote: "The Batavian Republic nationalised the company in 1796; its charter expired on 31 December 1799, and its possessions and debts passed to the state on 1 January 1800.",
     summary:
