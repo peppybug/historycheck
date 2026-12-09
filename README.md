@@ -39,6 +39,19 @@ The launch database holds **239 hand-written events** spanning about 5,000 years
 - Self-hosted fonts via Fontsource: Newsreader (headings and long-form reading), Figtree (interface)
 - `zod` for input validation; HMAC-signed session cookies for the admin area
 
+## Hosting on Cloudflare Pages (historycheck.net)
+
+The production site is served by **Cloudflare Pages** at <https://historycheck.net>. `.github/workflows/cloudflare.yml` runs on every push to `main`, daily and on demand. It builds exactly like the GitHub Pages workflow below (temporary Postgres, `npm run build:pages`), but at the root of the domain (`NEXT_PUBLIC_BASE_PATH=""`, `NEXT_PUBLIC_SITE_URL=https://historycheck.net`), then uploads `./out` with `wrangler pages deploy`. The build runs on GitHub because it needs Postgres, which Cloudflare's own build environment does not provide.
+
+**One-time setup:**
+
+1. Add `historycheck.net` to Cloudflare (free plan) and point the registrar's nameservers to Cloudflare.
+2. Create an API token (Cloudflare → My Profile → API Tokens → Create token → **Edit Cloudflare Workers** template, or a custom token with **Account → Cloudflare Pages → Edit**), and note the **Account ID** (shown on the domain's Overview page).
+3. In GitHub → Settings → Secrets and variables → Actions, add the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`, then run **Actions → Deploy to Cloudflare Pages → Run workflow**. The first run creates the `historycheck` Pages project.
+4. Cloudflare → Workers & Pages → historycheck → **Custom domains** → add `historycheck.net` and `www.historycheck.net`. Cloudflare creates the DNS records and the HTTPS certificate.
+
+`public/_headers` sets security headers and long-term caching for hashed build files on Cloudflare. A deployment may hold up to 20,000 files of at most 25 MiB each; the workflow checks both before uploading.
+
 ## Hosting on GitHub Pages
 
 The public site is deployed as a fully static export by `.github/workflows/pages.yml`. On every push to `main` (or the current default branch), and once a day, the workflow:
