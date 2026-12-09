@@ -7,6 +7,8 @@
 
 **Explore the past. Understand the present.**
 
+Live at **[historycheck.net](https://historycheck.net)**.
+
 Historycheck is a searchable, connected record of world history. Every event page explains what happened, the context that produced it, the people and places involved, what came before and what happened next, with dates checked against Wikidata and archival images matched to the exact subject.
 
 The launch database holds **239 hand-written events** spanning about 5,000 years across all ten regions of the record, plus **290 people**, **210 places**, **18 civilizations**, **10 belief systems** and **14 figures of Greek mythology** (clearly labelled as myth, not history), **1,919** verified Wikimedia Commons images, **2,670** sources (1,217 institutional sources beyond the Wikipedia and Wikidata anchors) and **267** typed connections between events, 94 of them causal. 117 events have dates that match Wikidata exactly; every other event shows on its page why it is partially verified.
