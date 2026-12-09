@@ -54,6 +54,8 @@ The production site is served by **Cloudflare Pages** at <https://historycheck.n
 
 ## Hosting on GitHub Pages
 
+> **Now a redirect.** Production moved to Cloudflare Pages (above). `.github/workflows/pages.yml` publishes only `redirect/`, which forwards every old `peppybug.github.io/historycheck/…` link to the same page on historycheck.net. The steps below describe how to host the full site on GitHub Pages instead, should you ever need to.
+
 The public site is deployed as a fully static export by `.github/workflows/pages.yml`. On every push to `main` (or the current default branch), and once a day, the workflow:
 
 1. starts a throwaway PostgreSQL 16 service;
